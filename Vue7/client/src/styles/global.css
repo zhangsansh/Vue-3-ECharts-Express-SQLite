@@ -1,0 +1,34 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body, #app {
+  width: 100%;
+  height: 100%;
+  font-family: "DIN Alternate", "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif;
+  background: #020b1a;
+  color: #e8f4ff;
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(64, 158, 255, 0.45);
+  border-radius: 3px;
+}
+
+.page-full {
+  width: 100%;
+  min-height: 100%;
+}
+
+.chart-box {
+  width: 100%;
+  height: 100%;
+  min-height: 240px;
+  flex: 1;
+}
